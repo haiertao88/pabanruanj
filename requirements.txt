@@ -1,0 +1,8 @@
+Pillow
+python-docx
+pdfplumber
+requests
+urllib3
+beautifulsoup4
+docx2pdf
+pymupdf
